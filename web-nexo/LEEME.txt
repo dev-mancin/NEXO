@@ -1,0 +1,39 @@
+NEXO WEB - cómo subirla a InfinityFree
+======================================
+
+Contenido
+  index.php          Página principal (carga el diseño y la lógica)
+  config.php         URL y clave pública de Supabase, moneda y métodos de pago
+  .htaccess          Bloquea config.php desde el navegador y evita listar carpetas
+  assets/css/style.css
+  assets/js/app.js   Toda la lógica (login, ventas, inventario, gastos, etc.)
+  assets/favicon.svg
+
+1) Subir los archivos
+  - Entra a tu cuenta de InfinityFree > "Administrador de archivos" (o usa FTP).
+  - Abre la carpeta "htdocs" de tu dominio y sube TODO el contenido de esta carpeta
+    (index.php, config.php, .htaccess y la carpeta assets) directamente dentro de htdocs.
+  - Borra el archivo "index2.html" que InfinityFree crea por defecto, si existe.
+  - Activa el certificado SSL gratuito (HTTPS) para tu dominio. Es necesario para que
+    el navegador deje usar la sesión de forma segura.
+
+2) Configurar Supabase (una sola vez) - para que funcionen los correos
+  Supabase > Authentication > URL Configuration:
+    - Site URL:      https://TU-DOMINIO/          (ej. https://nexo.infinityfreeapp.com/)
+    - Redirect URLs: añade https://TU-DOMINIO/
+  Sin esto, los enlaces de "confirmar correo" y "recuperar contraseña" llevarían a otra dirección.
+  (La app Android sigue funcionando: su redirect nexo://reset ya está añadido.)
+
+3) Uso
+  - Es la MISMA base de datos que la app Android: usuarios, productos y ventas son comunes.
+  - Versión 2 (varios negocios): cada persona crea su negocio (lo aprueba el administrador de NEXO)
+    o se une con el código de un negocio (lo aprueba el administrador de ese negocio).
+    Los administradores usan verificación en dos pasos (app Authenticator); los vendedores solo su contraseña.
+    Caja: hay que abrirla para vender y cerrarla al terminar el turno.
+    Administrador de la plataforma: pestañas Negocios, Usuarios y Novedades (anuncios y versión/APK).
+  - Si cambias la clave pública de Supabase, edítala solo en config.php.
+
+Seguridad
+  - La clave "publishable" de config.php es pública por diseño: la seguridad real la dan las
+    políticas RLS de Supabase (cada rol solo ve y modifica lo que le corresponde).
+  - NUNCA pongas aquí la clave "secret" ni "service_role".

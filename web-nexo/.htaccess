@@ -1,0 +1,15 @@
+DirectoryIndex index.php
+Options -Indexes
+
+# Permite descargar el APK de Android
+AddType application/vnd.android.package-archive .apk
+
+# Evita que se pueda leer el archivo de configuración desde el navegador
+<Files "config.php">
+  Require all denied
+</Files>
+
+<IfModule mod_headers.c>
+  Header set X-Content-Type-Options "nosniff"
+  Header set X-Frame-Options "SAMEORIGIN"
+</IfModule>

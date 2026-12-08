@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nx_login_subtitle">Inventario y ventas, en un solo lugar</string>
+    <string name="nx_login_btn">Ingresar</string>
+</resources>

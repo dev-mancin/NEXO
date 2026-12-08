@@ -1,0 +1,3 @@
+-- NEXO · Bloque E: el administrador de la plataforma ve info de usuarios y negocios (sin dinero) y edita nombres/roles.
+-- (Ya aplicado en Supabase; se guarda aquí como respaldo.) Ver funciones: admin_listar_usuarios (con negocio_id),
+-- admin_detalle_negocio, admin_editar_negocio, admin_editar_usuario.

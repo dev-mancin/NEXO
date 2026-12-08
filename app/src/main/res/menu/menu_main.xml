@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:id="@+id/action_modo" android:title="Cambiar de panel" app:showAsAction="never" />
+    <item android:id="@+id/action_gastos" android:title="Gastos" app:showAsAction="never" />
+    <item android:id="@+id/action_exportar" android:title="Exportar a Excel" app:showAsAction="never" />
+    <item android:id="@+id/action_backup" android:title="Copia de seguridad" app:showAsAction="never" />
+    <item android:id="@+id/action_movimientos" android:title="Historial de inventario" app:showAsAction="never" />
+    <item android:id="@+id/action_equipo" android:title="Equipo y roles" app:showAsAction="never" />
+    <item android:id="@+id/action_minegocio" android:title="Mi negocio" app:showAsAction="never" />
+    <item android:id="@+id/action_novedades" android:title="Novedades y avisos" app:showAsAction="never" />
+    <item android:id="@+id/action_logout" android:title="Cerrar sesión" app:showAsAction="never" />
+</menu>

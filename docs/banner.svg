@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-label="NEXO - Inventario y ventas para varios negocios">
+  <defs>
+    <linearGradient id="fondo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1210"/>
+      <stop offset="1" stop-color="#10261c"/>
+    </linearGradient>
+    <radialGradient id="brillo" cx="0.85" cy="0.1" r="0.7">
+      <stop offset="0" stop-color="#3ecf8e" stop-opacity="0.26"/>
+      <stop offset="1" stop-color="#3ecf8e" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="300" rx="18" fill="url(#fondo)"/>
+  <rect width="1200" height="300" rx="18" fill="url(#brillo)"/>
+  <rect x="80" y="96" width="108" height="108" rx="26" fill="#0d1210" stroke="#3ecf8e" stroke-width="3"/>
+  <text x="134" y="168" text-anchor="middle" font-family="Segoe UI, system-ui, sans-serif" font-size="52" font-weight="800" fill="#3ecf8e">NX</text>
+  <text x="224" y="152" font-family="Segoe UI, system-ui, sans-serif" font-size="78" font-weight="800" fill="#e8f1ec" letter-spacing="-2">NEXO</text>
+  <text x="228" y="196" font-family="Segoe UI, system-ui, sans-serif" font-size="26" fill="#8da399">Inventario y ventas para varios negocios · Web + Android</text>
+  <g font-family="Segoe UI, system-ui, sans-serif" font-size="15" fill="#3ecf8e">
+    <rect x="228" y="224" width="120" height="30" rx="15" fill="none" stroke="#3ecf8e" stroke-opacity=".5"/><text x="288" y="244" text-anchor="middle">Multi-negocio</text>
+    <rect x="360" y="224" width="96" height="30" rx="15" fill="none" stroke="#3ecf8e" stroke-opacity=".5"/><text x="408" y="244" text-anchor="middle">2FA TOTP</text>
+    <rect x="468" y="224" width="148" height="30" rx="15" fill="none" stroke="#3ecf8e" stroke-opacity=".5"/><text x="542" y="244" text-anchor="middle">Caja por turno</text>
+    <rect x="628" y="224" width="86" height="30" rx="15" fill="none" stroke="#3ecf8e" stroke-opacity=".5"/><text x="671" y="244" text-anchor="middle">RLS</text>
+  </g>
+</svg>

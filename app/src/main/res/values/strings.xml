@@ -1,0 +1,74 @@
+<resources>
+    <string name="app_name">NEXO</string>
+
+    <!-- Main / Login -->
+    <string name="welcome_nexo">Bienvenido a NEXO</string>
+    <string name="login_button">Iniciar Sesión</string>
+    <string name="login_title">NEXO</string>
+    <string name="login_subtitle">Inicia sesión para gestionar tu inventario</string>
+    <string name="hint_email">Correo electrónico</string>
+    <string name="hint_password">Contraseña</string>
+    <string name="error_empty_fields">Por favor completa todos los campos</string>
+    <string name="error_login_failed">Error de credenciales</string>
+    <string name="error_network">Error de conexión</string>
+    <string name="toast_welcome">¡Bienvenido a NEXO!</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_title">Inventario</string>
+    <string name="dashboard_empty">No hay productos aún</string>
+    <string name="dashboard_empty_subtitle">Pulsa el botón + para agregar tu primer producto</string>
+    <string name="logout_button">Cerrar Sesión</string>
+    <string name="toast_logout">Sesión cerrada correctamente</string>
+
+    <!-- Productos -->
+    <string name="fab_add_product">Agregar producto</string>
+    <string name="dialog_title_new_product">Nuevo Producto</string>
+    <string name="dialog_title_edit_product">Editar Producto</string>
+    <string name="dialog_title_new_category">Nueva Categoría</string>
+    <string name="hint_product_name">Nombre del producto</string>
+    <string name="hint_product_description">Descripción (opcional)</string>
+    <string name="hint_product_price">Precio</string>
+    <string name="hint_product_stock">Stock inicial</string>
+    <string name="hint_category_name">Nombre de la categoría</string>
+    <string name="label_category">Categoría</string>
+    <string name="label_price_prefix">S/ </string>
+    <string name="label_stock">Stock: %d</string>
+    <string name="label_stock_zero">Agotado</string>
+    <string name="button_save">Guardar</string>
+    <string name="button_cancel">Cancelar</string>
+    <string name="button_delete">Eliminar</string>
+    <string name="button_edit">Editar</string>
+
+    <!-- Confirmaciones -->
+    <string name="dialog_confirm_delete_title">Eliminar producto</string>
+    <string name="dialog_confirm_delete_message">¿Estás seguro de que deseas eliminar \"%s\"? Esta acción no se puede deshacer.</string>
+    <string name="dialog_confirm_delete_category_title">Eliminar categoría</string>
+    <string name="dialog_confirm_delete_category_message">¿Eliminar la categoría \"%s\"? Los productos asociados quedarán sin categoría.</string>
+
+    <!-- Mensajes -->
+    <string name="toast_product_created">Producto creado correctamente</string>
+    <string name="toast_product_updated">Producto actualizado correctamente</string>
+    <string name="toast_product_deleted">Producto eliminado</string>
+    <string name="toast_category_created">Categoría creada correctamente</string>
+    <string name="toast_category_deleted">Categoría eliminada</string>
+    <string name="toast_error_generic">Ocurrió un error, intente nuevamente</string>
+
+    <!-- Spinner / Categoría -->
+    <string name="spinner_select_category">Seleccionar categoría</string>
+    <string name="spinner_no_category">Sin categoría</string>
+
+    <!-- Títulos de diálogo de categoría -->
+    <string name="dialog_title_edit_category">Editar Categoría</string>
+
+    <!-- POS -->
+    <string name="pos_title">Punto de Venta</string>
+    <string name="pos_search_hint">Buscar producto, categoría o código...</string>
+    <string name="pos_no_products">No se encontraron productos</string>
+    <string name="cart_title">Resumen de Venta</string>
+    <string name="btn_confirm_sale">Finalizar Venta</string>
+    <string name="btn_cancel_shop">Continuar comprando</string>
+    <string name="dialog_confirm_sale_title">Confirmar Venta</string>
+    <string name="dialog_confirm_sale_message">¿Deseas finalizar la venta?</string>
+    <string name="toast_sale_success">Venta realizada con éxito</string>
+    <string name="toast_cart_empty">Tu carrito está vacío</string>
+</resources>

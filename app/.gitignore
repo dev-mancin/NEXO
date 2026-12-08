@@ -1,0 +1,13 @@
+# Archivos locales y credenciales
+local.properties
+.gradle/
+.idea/
+*.iml
+
+# Carpetas de compilación
+build/
+app/build/
+
+# Capturas y logs
+.DS_Store
+captures/

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- NEXO · tema OSCURO (verde Supabase) -->
+    <color name="nexo_primary">#3ECF8E</color>
+    <color name="nexo_primary_variant">#24B47E</color>
+    <color name="nexo_primary_container">#12372A</color>
+    <color name="nexo_on_primary">#06231A</color>
+
+    <color name="nexo_bg_app">#121212</color>
+    <color name="nexo_surface">#1C1C1C</color>
+    <color name="nexo_surface_variant">#262626</color>
+    <color name="nexo_glass">#B31E1E1E</color>
+
+    <color name="nexo_text_primary">#EDEDED</color>
+    <color name="nexo_text_secondary">#9BA5A0</color>
+    <color name="nexo_text_disabled">#5F6965</color>
+    <color name="nexo_border">#33403A</color>
+    <color name="nexo_divider">#2A2F2D</color>
+
+    <color name="nexo_success">#3ECF8E</color>
+    <color name="nexo_success_container">#12372A</color>
+    <color name="nexo_danger">#F2555A</color>
+    <color name="nexo_danger_container">#3B1A1C</color>
+    <color name="nexo_warning">#F5A524</color>
+    <color name="nexo_warning_container">#3A2C10</color>
+
+    <color name="nexo_blob">#383ECF8E</color>
+</resources>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Los colores del modo oscuro viven en values-night/colors.xml; el tema base es común. -->
+    <style name="Theme.NEXO" parent="Base.Theme.NEXO" />
+</resources>

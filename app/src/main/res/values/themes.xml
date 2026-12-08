@@ -1,0 +1,35 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.NEXO" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/nexo_primary</item>
+        <item name="colorOnPrimary">@color/nexo_on_primary</item>
+        <item name="colorPrimaryContainer">@color/nexo_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/nexo_text_primary</item>
+        <item name="colorSecondary">@color/nexo_primary</item>
+        <item name="colorOnSecondary">@color/nexo_on_primary</item>
+        <item name="colorSecondaryContainer">@color/nexo_primary_container</item>
+        <item name="colorOnSecondaryContainer">@color/nexo_text_primary</item>
+        <item name="colorError">@color/nexo_danger</item>
+        <item name="colorSurface">@color/nexo_surface</item>
+        <item name="colorSurfaceVariant">@color/nexo_surface_variant</item>
+        <item name="colorOnSurface">@color/nexo_text_primary</item>
+        <item name="colorOnSurfaceVariant">@color/nexo_text_secondary</item>
+        <item name="android:colorBackground">@color/nexo_bg_app</item>
+        <item name="colorOnBackground">@color/nexo_text_primary</item>
+        <item name="colorOutline">@color/nexo_border</item>
+        <item name="colorOutlineVariant">@color/nexo_divider</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar" tools:targetApi="m">@bool/nexo_light_bars</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="o_mr1">@bool/nexo_light_bars</item>
+    </style>
+
+    <style name="Theme.NEXO" parent="Base.Theme.NEXO" />
+
+    <style name="NexoChip" parent="Widget.Material3.Chip.Filter">
+        <item name="chipBackgroundColor">@color/chip_bg</item>
+        <item name="chipStrokeColor">@color/nexo_border</item>
+        <item name="chipStrokeWidth">1dp</item>
+        <item name="android:textColor">@color/chip_text</item>
+        <item name="checkedIconVisible">false</item>
+    </style>
+</resources>
